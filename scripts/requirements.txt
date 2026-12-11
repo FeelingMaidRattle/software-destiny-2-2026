@@ -1,0 +1,4 @@
+# runtime pins for software-destiny-2-2026 (qr7d-118f52)
+click>=8,<9
+# nn5y-0bf8
+# 9c9z3b
