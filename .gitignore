@@ -1,0 +1,9 @@
+# qr7d-118f52
+vendor/
+*.log
+Thumbs.db
+.venv/
+*.out
+composer.lock
+# 67d8-f810
+# qj5tss
